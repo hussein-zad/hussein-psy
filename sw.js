@@ -1,7 +1,7 @@
 /* العلاج النفسي — service worker */
-const V = 'v1';
+const V = 'v2';
 const CORE = 'psy-core-' + V;
-const AUDIO = 'psy-audio-' + V;
+const AUDIO = 'psy-audio-v1';
 
 const CORE_FILES = [
   './',
@@ -13,6 +13,7 @@ const CORE_FILES = [
   './icons/icon-maskable-512.png',
   './pdf/shrah.pdf',
   './pdf/questions.pdf',
+  './pdf/terms.pdf',
   './maps/m01.png', './maps/m02.png', './maps/m03.png', './maps/m04.png',
   './maps/m05.png', './maps/m06.png', './maps/m07.png', './maps/m08.png',
   './maps/m09.png', './maps/m10.png', './maps/m11.png', './maps/m12.png'

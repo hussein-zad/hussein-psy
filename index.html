@@ -72,6 +72,30 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
 .offpanel .st{color:var(--muted);font-size:13px;margin-top:8px;line-height:1.7}
 .dlbtn{width:100%;border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:10px;padding:11px 12px;font-family:inherit;font-size:14.5px;font-weight:700}
 .dlbtn[disabled]{opacity:.55}
+.termsbar{padding:6px 0 2px}
+.tcount{color:var(--muted);font-size:13px;margin:8px 2px 10px}
+.tgroup{margin:14px 0 4px}
+.tgroup h3{font-size:15px;color:var(--navy);margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;table-layout:fixed}
+.tbl th{background:#eef2f7;color:var(--navy);font-size:13px;padding:9px 10px;text-align:right;border-bottom:1px solid var(--line);font-weight:700}
+.tbl th:nth-child(1){width:31%}
+.tbl th:nth-child(2){width:25%}
+.tbl td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px;line-height:1.75}
+.tbl tbody tr:last-child td{border-bottom:none}
+.tbl .en{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:700;color:var(--red);font-size:13.5px;direction:ltr;text-align:left;letter-spacing:.2px;word-break:break-word}
+.tbl .ar{font-weight:700;color:var(--navy);font-size:14.5px}
+.tbl .ex{color:#31404f;font-size:13.5px}
+@media (max-width:560px){
+  .tbl{display:block;border:none;background:transparent;table-layout:auto}
+  .tbl thead{display:none}
+  .tbl tbody,.tbl tr{display:block;width:100%}
+  .tbl tr{margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:11px 13px}
+  .tbl td{display:block;border:none;padding:0;width:100%}
+  .tbl .en{margin-bottom:3px}
+  .tbl .ar{margin-bottom:5px;font-size:15px}
+  .tbl .ex{font-size:14px;line-height:1.8}
+}
+.tempty{color:var(--muted);text-align:center;padding:26px 0;font-size:14px}
 </style></head><body>
 <header>
   <div class="brand">أ. حسين أيمن محمد — أخصائي نفسي إكلينيكي</div>
@@ -79,6 +103,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
 </header>
 <nav>
   <button data-tab="q" class="on">٢٠٠ سؤال</button>
+  <button data-tab="t">المصطلحات</button>
   <button data-tab="a">الصوت والشرح</button>
   <button data-tab="m">الخرايط</button>
   <button data-tab="i">عن التطبيق</button>
@@ -89,12 +114,157 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
     <div class="chips" id="chips"></div>
     <div id="list"></div>
   </section>
+  <section class="tab" id="s-t">
+<div class="termsbar"><input class="search" id="tsearch" placeholder="دوّر على مصطلح بالعربي أو بالإنجليزي…"></div>
+<div class="tcount" id="tcount">١١٨ مصطلح</div>
+<a class="pdfbtn" style="display:block;margin:0 0 12px" href="pdf/terms.pdf" download="مصطلحات العلاج النفسي.pdf">PDF المصطلحات</a>
+<div class="tgroup"><h3>مصطلحات عامة في العلاج النفسي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Psychotherapy</td><td class="ar">العلاج النفسي</td><td class="ex">مجموعة أساليب تُحدث تأثيراً سيكولوجياً في سلوك العميل بهدف تحريره من الأفكار والمشاعر السلبية وإحداث تغيير في بناء الشخصية.</td></tr>
+<tr class="tm"><td class="en">Psychotherapist</td><td class="ar">المعالج النفسي</td><td class="ex">حاصل على دكتوراه في تخصص الصحة النفسية والعلاج النفسي.</td></tr>
+<tr class="tm"><td class="en">Psychologist</td><td class="ar">الأخصائي النفسي</td><td class="ex">خريج قسم علم النفس، يقدم الخدمة النفسية ضمن الفريق العلاجي.</td></tr>
+<tr class="tm"><td class="en">Psychiatrist</td><td class="ar">الطبيب النفسي</td><td class="ex">من كلية الطب، متخصص في علاج الأمراض النفسية والعصبية وله حق وصف العقاقير.</td></tr>
+<tr class="tm"><td class="en">Social Worker</td><td class="ar">الأخصائي النفسي الاجتماعي</td><td class="ex">خريج معاهد الخدمة الاجتماعية، يشارك في الفريق العلاجي.</td></tr>
+<tr class="tm"><td class="en">Individual Therapy</td><td class="ar">العلاج الفردي</td><td class="ex">يُقدم لمريض واحد في الجلسة وفق حالته وخطة يحددها المعالج والعميل.</td></tr>
+<tr class="tm"><td class="en">Group Psychotherapy</td><td class="ar">العلاج الجمعي</td><td class="ex">يُقدم لمجموعة من ستة إلى ثمانية متجانسين متشابهي المشكلات، بجلسات أسبوعية قد تطول عامين.</td></tr>
+<tr class="tm"><td class="en">Insight</td><td class="ar">الاستبصار</td><td class="ex">فهم المريض لحالته ودوافعه ومحددات سلوكه غير الشعورية، وهو هدف أساسي في معظم المدارس.</td></tr>
+<tr class="tm"><td class="en">Unconscious</td><td class="ar">اللاشعور</td><td class="ex">الجزء الأكبر والمحرك للحياة العقلية، وفيه الذكريات المكبوتة والصراعات التي توجّه السلوك.</td></tr>
+<tr class="tm"><td class="en">Defense Mechanisms</td><td class="ar">الحيل الدفاعية</td><td class="ex">وسائل يستخدمها اللاشعور لمواجهة القلق والخجل كالكبت والإسقاط والتبرير ورد الفعل العكسي.</td></tr>
+<tr class="tm"><td class="en">Resistance</td><td class="ar">المقاومة</td><td class="ex">حيل لاشعورية يستخدمها الأنا للحفاظ على الوضع القائم وتجنب القلق الناتج عن مواجهة الحقيقة.</td></tr>
+<tr class="tm"><td class="en">Neurosis</td><td class="ar">العصاب</td><td class="ex">اضطراب نفسي لا يفقد فيه الشخص اتصاله بالواقع، ويُستخدم التحليل النفسي مع حالات عصاب العرض.</td></tr>
+<tr class="tm"><td class="en">Psychosis</td><td class="ar">الذهان</td><td class="ex">اضطراب أشد يمس الإدراك والواقع، ومنه ذهان الهوس الاكتئابي والفصام.</td></tr>
+<tr class="tm"><td class="en">Working Alliance</td><td class="ar">تحالف العمل</td><td class="ex">اتفاق بين المعالج والعميل في جو من الثقة والفهم والمرونة، يساعده على استدعاء المكبوتات والاستبصار بها.</td></tr>
+<tr class="tm"><td class="en">Catharsis</td><td class="ar">التنفيس / التطهير</td><td class="ex">تفريغ انفعالي للمشاعر المكبوتة، وهو ما فعله بروير مع مريضته عندما تحدثت عن ذكرياتها المؤلمة.</td></tr>
+<tr class="tm"><td class="en">Empathy</td><td class="ar">التعاطف الوجداني</td><td class="ex">وضع المعالج نفسه موضع العميل وفهم مشاعره، وهو شرط للتعلم العلاجي وللعلاقة العلاجية الناجحة.</td></tr>
+<tr class="tm"><td class="en">Unconditional Positive Regard</td><td class="ar">الاحترام غير المشروط</td><td class="ex">تقبل العميل كما هو دون أحكام، وهو أساس المناخ العلاجي الذي يشجعه على البوح.</td></tr>
+<tr class="tm"><td class="en">Confidentiality</td><td class="ar">السرية</td><td class="ex">التزام المعالج بأن ما يبوح به المريض محاط بسرية تامة لا يطلع عليه أحد إلا في إطار العلاج والبحث العلمي.</td></tr>
+<tr class="tm"><td class="en">Termination</td><td class="ar">إنهاء العلاج</td><td class="ex">المرحلة الأخيرة بعد تحقيق الأهداف، وقد يقاومها العميل لأن العلاج صار بالنسبة له طريقة حياة لا وسيلة لغاية.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات التحليل النفسي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Psychoanalytic therapy</td><td class="ar">العلاج بالتحليل النفسي</td><td class="ex">طريقة تقوم على الاستقصاء بهدف علاج الاضطرابات العصابية والكشف عن المواد المكبوتة.</td></tr>
+<tr class="tm"><td class="en">Free Association</td><td class="ar">التداعي الحر</td><td class="ex">الإجراء الرئيسي في التحليل: استرخاء المريض وإفصاحه عن كل ما يدور بخاطره دون قيد أو توجيه.</td></tr>
+<tr class="tm"><td class="en">Dream Analysis</td><td class="ar">تحليل الأحلام</td><td class="ex">استخدام رموز الحلم لاستدعاء الصراعات والرغبات المكبوتة، فالحلم الطريق الملكي إلى اللاشعور.</td></tr>
+<tr class="tm"><td class="en">Analysis of Resistance</td><td class="ar">تحليل المقاومة</td><td class="ex">كشف الحيل الدفاعية كالتأخر والصمت والنسيان وتفسيرها للمريض ليتخلى عن دفاعاته.</td></tr>
+<tr class="tm"><td class="en">Interpretation</td><td class="ar">التفسير</td><td class="ex">وضع اليد على الاحتياجات والدوافع اللاشعورية وجعل المريض يشعر بأنه مفهوم، لاحتواء القلق وكشف الصراع.</td></tr>
+<tr class="tm"><td class="en">Transference</td><td class="ar">التحويل</td><td class="ex">إسقاط المريض مشاعر حب أو كراهية على المعالج باعتباره رمزاً لشخص من ماضيه.</td></tr>
+<tr class="tm"><td class="en">Counter Transference</td><td class="ar">التحويل المضاد</td><td class="ex">مشاعر المعالج نحو المريض النابعة من عناصر مكبوتة غير محللة في لاشعوره، وعليه ضبطها.</td></tr>
+<tr class="tm"><td class="en">Id</td><td class="ar">الهو</td><td class="ex">جانب الدوافع الغريزية التي تسعى للذة السريعة وتخضع لمبدأ اللذة، وتظهر رغباته في الأحلام بشكل رمزي.</td></tr>
+<tr class="tm"><td class="en">Ego</td><td class="ar">الأنا</td><td class="ex">الجانب الذي يواجه الواقع ويستخدم الحيل الدفاعية لتجنب القلق الناتج عن مواجهة الحقيقة.</td></tr>
+<tr class="tm"><td class="en">Libido</td><td class="ar">الليبيدو (الطاقة الجنسية)</td><td class="ex">الطاقة الجنسية التي تسعى للذة السريعة وتخضع لمبدأ اللذة، مقابل دوافع الذات التي تخضع لمبدأ الواقع.</td></tr>
+<tr class="tm"><td class="en">Psychosexual Stages</td><td class="ar">مراحل النمو النفسي الجنسي</td><td class="ex">الفمية والشرجية والقضيبية ثم التناسلية، يفصل بينها فترة كمون، وكفاءة الشخصية تعتمد على حل صراعات كل مرحلة.</td></tr>
+<tr class="tm"><td class="en">Psychic Determinism</td><td class="ar">الحتمية النفسية</td><td class="ex">لكل سلوك سبب ودافع حتى النسيان وزلات اللسان، والوصول لهذا الدافع الخفي نصف طريق العلاج.</td></tr>
+<tr class="tm"><td class="en">Working Through</td><td class="ar">العمل من خلال / التكرار العلاجي</td><td class="ex">إعادة المريض خبرات طفولته في الجلسة ونظرته للمحلل، ليتمكن من كشف الأجزاء التي تشوه إدراكه لنفسه وللآخرين.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات العلاج السلوكي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Behavior therapy</td><td class="ar">العلاج السلوكي</td><td class="ex">تطبيق نظريات وقواعد التعلم بهدف تعديل السلوك المضطرب أو غير التوافقي، مع التركيز على هنا والآن.</td></tr>
+<tr class="tm"><td class="en">Behavior Modification</td><td class="ar">تعديل السلوك</td><td class="ex">بناء بيئة تعلم تُكتسب فيها مهارات وسلوكيات جيدة مع خفض غير المرغوب، وهو أشمل من العلاج السلوكي.</td></tr>
+<tr class="tm"><td class="en">Reinforcement</td><td class="ar">التدعيم / التعزيز</td><td class="ex">إجراء يزيد احتمال تكرار السلوك، إيجابياً بتقديم مكافأة أو سلبياً بإزالة مثير غير سار.</td></tr>
+<tr class="tm"><td class="en">Generalization</td><td class="ar">التعميم</td><td class="ex">امتداد الاستجابة المتعلمة إلى مثيرات مشابهة للمثير الأصلي.</td></tr>
+<tr class="tm"><td class="en">Extinction</td><td class="ar">الانطفاء</td><td class="ex">سحب التدعيمات التي كانت تغذي السلوك غير المرغوب حتى يتوقف.</td></tr>
+<tr class="tm"><td class="en">Counter Conditioning</td><td class="ar">الاشتراط المضاد</td><td class="ex">بناء استجابة متوافقة تناقض الاستجابة غير المتوافقة في الموقف نفسه.</td></tr>
+<tr class="tm"><td class="en">Systematic Desensitization</td><td class="ar">التحصين المنهجي (التسكين المنظم)</td><td class="ex">مواجهة متدرجة لمثيرات القلق مع الحفاظ على الاسترخاء، من الأسهل إلى الأصعب في مدرج القلق.</td></tr>
+<tr class="tm"><td class="en">Modeling</td><td class="ar">النمذجة</td><td class="ex">تعلم سلوكيات مرغوبة عن طريق ملاحظة نموذج، ومن أقواها النمذجة بالمشاركة.</td></tr>
+<tr class="tm"><td class="en">Reciprocal Inhibition</td><td class="ar">الكف المتبادل</td><td class="ex">كف نمطين سلوكيين مترابطين وإحلال استجابة متوافقة محلهما، كالاسترخاء لكف الضيق.</td></tr>
+<tr class="tm"><td class="en">Avoidance Conditioning</td><td class="ar">الاشتراط التجنبي</td><td class="ex">تحويل سلوك الإقدام إلى تجنب بربط المثير المرغوب بمثير منفر كربط الكحول بعقار يسبب الغثيان.</td></tr>
+<tr class="tm"><td class="en">Flooding</td><td class="ar">الغمر (الإغراق)</td><td class="ex">مواجهة مباشرة وسريعة للمثير المخيف دون تدرج، واقعية أو بالتخيل، لإدراك عدم حدوث نتائج كارثية.</td></tr>
+<tr class="tm"><td class="en">Base Line</td><td class="ar">خط الأساس</td><td class="ex">قياس السلوك قبل التدخل، يُقارن به القياس البعدي للتحقق من فاعلية العلاج.</td></tr>
+<tr class="tm"><td class="en">Assertiveness Training</td><td class="ar">التدريب التوكيدي</td><td class="ex">تدريب العميل على التعبير المباشر عن نفسه والتعامل بفعالية في المواقف الاجتماعية، وغالبًا في مجموعات.</td></tr>
+<tr class="tm"><td class="en">Shaping</td><td class="ar">التشكيل / التقريب التدريجي</td><td class="ex">بناء السلوك المرغوب على خطوات صغيرة متتابعة، وكل خطوة تُدعَّم حتى نصل إلى السلوك النهائي.</td></tr>
+<tr class="tm"><td class="en">Token Economy</td><td class="ar">الاقتصاد الرمزي</td><td class="ex">تقديم مكافآت رمزية تُستبدل لاحقًا بمزايا، لتعزيز السلوك المرغوب وتثبيته.</td></tr>
+<tr class="tm"><td class="en">Graded Exposure</td><td class="ar">التعريض المتدرج</td><td class="ex">مواجهة المثير المسبب للقلق على درجات تصاعدية بدل المواجهة الكاملة مرة واحدة.</td></tr>
+<tr class="tm"><td class="en">Behavioral Assessment</td><td class="ar">التقييم السلوكي</td><td class="ex">رصد الاستجابات وظروف البيئة قبل المشكلة وبعدها لتحديد الشروط التي أدت إلى التعلم المرضي.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات العلاج المعرفي والعقلاني الانفعالي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Cognitive therapy</td><td class="ar">العلاج المعرفي</td><td class="ex">تحديد وتغيير التفكير والسلوك المضطربين والاستجابات الانفعالية عبر تصحيح التصورات والافتراضات الخاطئة.</td></tr>
+<tr class="tm"><td class="en">Automatic Thoughts</td><td class="ar">الأفكار التلقائية</td><td class="ex">أفكار سلبية تمر في ذهن المريض دون أن يعي أنها مسبقة وتخالف الواقع.</td></tr>
+<tr class="tm"><td class="en">Cognitive Distortions</td><td class="ar">التشويهات المعرفية</td><td class="ex">أخطاء في معالجة المعلومات تُنتج معارف مشوهة تقود إلى الانفعال والسلوك المضطرب.</td></tr>
+<tr class="tm"><td class="en">Non-adaptive Thoughts</td><td class="ar">الأفكار غير التكيفية</td><td class="ex">تفكير يعطّل الفرد عن التكيف مع الحياة ويؤثر على توافقه الداخلي بلا سبب، وهو وصف بيك.</td></tr>
+<tr class="tm"><td class="en">Socratic Dialogue</td><td class="ar">الحوار السقراطي</td><td class="ex">أسئلة تقود المريض إلى استنتاج صحيح بنفسه بدلاً من تلقّيه جواباً جاهزاً.</td></tr>
+<tr class="tm"><td class="en">ABC model</td><td class="ar">نموذج أ ب ج</td><td class="ex">الحدث المنشط A، ونظام المعتقدات B، والنتيجة الانفعالية والسلوكية C، ثم الدحض D والأثر E عند إليس.</td></tr>
+<tr class="tm"><td class="en">Activating event (A)</td><td class="ar">الحدث المنشط</td><td class="ex">الموقف أو الحدث الذي يواجهه الفرد، وهو ليس السبب المباشر في المشاعر.</td></tr>
+<tr class="tm"><td class="en">Beliefs system (B)</td><td class="ar">نظام المعتقدات</td><td class="ex">تفسير الفرد للحدث، ويكون عقلانياً منطقياً أو لاعقلانياً مشوهاً، وهو مصدر الاضطراب.</td></tr>
+<tr class="tm"><td class="en">Emotional behavioral consequence (C)</td><td class="ar">النتيجة الانفعالية والسلوكية</td><td class="ex">المشاعر والسلوك الناتجان عن نظام المعتقدات لا عن الحدث نفسه.</td></tr>
+<tr class="tm"><td class="en">Dispute (D)</td><td class="ar">الدحض والمناقشة</td><td class="ex">فحص الأفكار وإثبات عدم منطقيتها، وهو المدخل العملي لتغيير المعتقد اللاعقلاني.</td></tr>
+<tr class="tm"><td class="en">Effect psychological health (E)</td><td class="ar">الأثر / الصحة النفسية</td><td class="ex">إحلال أفكار أكثر عقلانية فتختفي المشاعر السلبية وتحل آثار معرفية وانفعالية وسلوكية متوازنة.</td></tr>
+<tr class="tm"><td class="en">Irrational Beliefs</td><td class="ar">المعتقدات اللاعقلانية</td><td class="ex">تفسيرات خاطئة على صورة وجوبيات وينبغيات وخاذلة للذات، تؤدي إلى نتائج انفعالية غير مرغوبة.</td></tr>
+<tr class="tm"><td class="en">Cognitive Restructuring</td><td class="ar">إعادة البناء المعرفي</td><td class="ex">إحلال أفكار وبدائل أكثر منطقية محل الأفكار المشوهة، وهو هدف بيك الأساسي في علاج الاضطرابات الانفعالية.</td></tr>
+<tr class="tm"><td class="en">Core Beliefs</td><td class="ar">الاعتقادات الأساسية</td><td class="ex">مخططات ذهنية عن الذات والعالم والمستقبل تتكون من الاستنتاجات المشوهة وتقود الأفكار التلقائية.</td></tr>
+<tr class="tm"><td class="en">Homework Assignments</td><td class="ar">الواجبات المنزلية</td><td class="ex">تمارين معرفية وسلوكية وانفعالية بين الجلسات (قراءة، كتابة، تخيل، استرخاء) لتقليل الانفعال السلبي.</td></tr>
+<tr class="tm"><td class="en">Reattribution</td><td class="ar">إعادة العزو</td><td class="ex">تدريب المريض على إرجاع خبراته السلبية إلى عوامل موضوعية متنوعة بدل لوم الذات والشعور بالعجز.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات العلاج المعرفي السلوكي والجدلي السلوكي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Cognitive Behavior Therapy (CBT)</td><td class="ar">العلاج المعرفي السلوكي</td><td class="ex">طريقة بنائية مركبة محددة الزمن ذات أثر توجيهي فعال، تُستخدم في القلق والاكتئاب والغضب وغيرها.</td></tr>
+<tr class="tm"><td class="en">Dialectical Behavior Therapy (DBT)</td><td class="ar">العلاج الجدلي السلوكي</td><td class="ex">علاج قائم على الدمج بين القبول والتغيير، طوّرته لينهان عام 1981 لاضطراب الشخصية الحدية.</td></tr>
+<tr class="tm"><td class="en">Mindfulness</td><td class="ar">اليقظة العقلية (الذهنية)</td><td class="ex">الوعي بالمدركات والأفكار والخبرات دون إصدار أحكام وتجنب التفكير المتطرف.</td></tr>
+<tr class="tm"><td class="en">Distress Tolerance</td><td class="ar">تحمل الضغوط</td><td class="ex">مهارات تهدئة الذات وتحسين اللحظة وتقييم الإيجابيات والسلبيات مع ظروف يصعب تغييرها.</td></tr>
+<tr class="tm"><td class="en">Emotion Regulation</td><td class="ar">تنظيم الانفعال</td><td class="ex">فهم الطبيعة التكيفية للانفعالات وعدم إصدار أحكام سريعة طبقاً لها وتقليل المعاناة العاطفية.</td></tr>
+<tr class="tm"><td class="en">Interpersonal Effectiveness</td><td class="ar">الفعالية البين شخصية</td><td class="ex">فهم الاحتياجات الشخصية والتوازن بينها وإقامة علاقات اجتماعية وإدارتها بكفاءة.</td></tr>
+<tr class="tm"><td class="en">Validation</td><td class="ar">التحقق من الصحة</td><td class="ex">الاعتراف بما هو صحيح في خبرة المريض وليس جعل الشيء صحيحاً، وأساس العمل مع الحساسية الانفعالية العالية.</td></tr>
+<tr class="tm"><td class="en">Borderline Personality Disorder</td><td class="ar">اضطراب الشخصية الحدية</td><td class="ex">اضطراب أساسي الاستخدام للعلاج الجدلي، تظهر فيه سلوكيات إيذاء الذات والعلاقات غير المستقرة.</td></tr>
+<tr class="tm"><td class="en">Exposure</td><td class="ar">التعريض</td><td class="ex">تعريض المريض للمثيرات المسببة للقلق بشكل مستمر (تخيلي أو متدرج أو واقعي) لإطفاء الأعراض السلبية.</td></tr>
+<tr class="tm"><td class="en">Self-Monitoring</td><td class="ar">المراقبة الذاتية</td><td class="ex">تسجيل المريض ما يقوم به في مفكرة أو نماذج مُعدّة، مما يخفض غالبًا تكرار السلوكيات غير المرغوبة.</td></tr>
+<tr class="tm"><td class="en">Problem Solving Training</td><td class="ar">التدريب على حل المشكلات</td><td class="ex">تسلسل منظم يستخدمه المريض كلما عايش توترًا أو ارتفاعًا في العدوانية أو انخفاضًا في المسؤولية الاجتماعية.</td></tr>
+<tr class="tm"><td class="en">Self-Talk</td><td class="ar">الحوار الذاتي</td><td class="ex">الرسالة الداخلية التي نخاطب بها أنفسنا؛ فإن كانت سلبية شعُرنا بالتدني وسلكنا وفق ما نفكر به.</td></tr>
+<tr class="tm"><td class="en">Dialectics</td><td class="ar">الجدلية</td><td class="ex">منطق يرى أكثر من حقيقة واحدة، ويستبدل التفكير الجامد «إما أو» بتفكير أكثر مرونة «كلهما».</td></tr>
+<tr class="tm"><td class="en">Chain Analysis</td><td class="ar">تحليل السلسلة</td><td class="ex">تتبع الخطوات والروابط التي أدت إلى سلوك مشكل خطوة بخطوة، للوصول إلى نقطة التدخل المناسبة.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات العلاج الزواجي والأسري واللعب</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Marital Therapy</td><td class="ar">العلاج الزواجي</td><td class="ex">علاج يهدف إلى حل مشكلات الزوجين الراهنة وتعديل السلوكيات السلبية وتعزيز الثقة والتوافق.</td></tr>
+<tr class="tm"><td class="en">Assessment phase</td><td class="ar">مرحلة التقدير</td><td class="ex">المرحلة الأولى في التدخل الزواجي: تحديد المشكلة وأنواع السلوكيات المسببة للشكوى بالقياس والمقابلات.</td></tr>
+<tr class="tm"><td class="en">Implementation phase</td><td class="ar">مرحلة التدخل المهني</td><td class="ex">المرحلة الثانية: مساعدة كل شريك على فهم الآخر وتقبله واستثارة الرغبة في التغيير.</td></tr>
+<tr class="tm"><td class="en">Termination phase</td><td class="ar">مرحلة الإنهاء</td><td class="ex">المرحلة الثالثة: تقويم عائد التدخل بالقياس البعدي ثم متابعة الحالات على فترات متباعدة.</td></tr>
+<tr class="tm"><td class="en">Emotional Divorce</td><td class="ar">الطلاق العاطفي</td><td class="ex">نمط علاقة تنعدم فيه المشاركة الانفعالية ويحل محلها إذعان واتفاق زائف مع نقص النضج.</td></tr>
+<tr class="tm"><td class="en">Neurotic Complementarily</td><td class="ar">التكامل العصابي</td><td class="ex">اتفاق لاشعوري غير معلن بين الزوجين على مساندة كل منهما أعراض الآخر التي ينكرها عليه.</td></tr>
+<tr class="tm"><td class="en">Family therapy</td><td class="ar">العلاج الأسري</td><td class="ex">أسلوب علاجي مخطط يستهدف سوء التكيف الأسري وأنماط التفاعل المضطربة، ويتعامل مع الأسرة كوحدة كلية.</td></tr>
+<tr class="tm"><td class="en">Genogram</td><td class="ar">التخطيط الوراثي</td><td class="ex">رسم مخطط بنائي للعلاقات عبر ثلاثة أجيال لفهم الحدود ودرجة الانتماء.</td></tr>
+<tr class="tm"><td class="en">Family Sculpting</td><td class="ar">نحت الأسرة (تصوير الأسرة)</td><td class="ex">تعبير غير لفظي بتجسيد أفراد الأسرة في الفراغ لفحص أبعاد القوة والتقارب.</td></tr>
+<tr class="tm"><td class="en">Play Therapy</td><td class="ar">العلاج باللعب</td><td class="ex">وسيلة تشخيصية وعلاجية تُكسب الطفل مهارات اجتماعية وذهنية وتعيد تشكيل تجاربه الانفعالية.</td></tr>
+<tr class="tm"><td class="en">World Technique</td><td class="ar">أداة صورة العالم</td><td class="ex">استخدام نماذج مصغرة من أشخاص وحيوانات وأشجار مع الرمل والماء لبناء عوالم تكشف درجة الاضطراب.</td></tr>
+<tr class="tm"><td class="en">Enactment</td><td class="ar">إعادة التمثيل</td><td class="ex">تجسيد المشكلة واقعيًا داخل الجلسة لرصد خلل التواصل مباشرة بدلًا من وصفه.</td></tr>
+<tr class="tm"><td class="en">Family Sculpture</td><td class="ar">تصوير الأسرة / النحت</td><td class="ex">تعبير غير لفظي بتجسيد أفراد الأسرة في الفراغ لفحص أبعاد القوة والتقارب بينهم.</td></tr>
+<tr class="tm"><td class="en">Triangulation</td><td class="ar">المثلثات</td><td class="ex">إدخال طرف ثالث (كطفل) في صراع بين طرفين لتخفيف التوتر، ويُستخدم مفهومها في العلاج البنائي.</td></tr>
+<tr class="tm"><td class="en">Boundaries</td><td class="ar">الحدود</td><td class="ex">الفوارق بين الأنساق الفرعية داخل الأسرة (الزوجين والأبناء)، وضبطها هدف أساسي في العلاج البنائي لمينوشين.</td></tr>
+<tr class="tm"><td class="en">Reframing</td><td class="ar">إعادة التسمية / الصياغة</td><td class="ex">صياغة المشكلة بمنظور مهني جديد يتجاوز لوم الفرد، فتصبح دافعًا للتغيير.</td></tr>
+<tr class="tm"><td class="en">Structural Family Therapy</td><td class="ar">العلاج الأسري البنائي</td><td class="ex">نموذج مينوشين: يغيّر التركيبة الأسرية (التحالفات والانشقاقات) ويضبط الحدود بين الأنساق الفرعية.</td></tr>
+<tr class="tm"><td class="en">Strategic Therapy</td><td class="ar">العلاج الاستراتيجي</td><td class="ex">نموذج دون جاكسون: ينظر للعرض المرضي كمشكلة نتجت عن حلول غير فعالة، ويعالج بإعطاء أساليب سلوكية مختلفة.</td></tr>
+<tr class="tm"><td class="en">Neurotic Complementarity</td><td class="ar">التكامل العصابي</td><td class="ex">اتفاق لاشعوري بين الزوجين على مساندة كل منهما للآخر في الإبقاء على الصفات التي ينكرها عليه.</td></tr>
+<tr class="tm"><td class="en">Non-directive Play Therapy</td><td class="ar">العلاج غير الموجه</td><td class="ex">مدرسة ترى دور المعالج سلبيًا (مستمع ومتقبل)، واللعب الحر وحده كافٍ لعلاج الاضطراب.</td></tr>
+</tbody></table></div>
+<div class="tgroup"><h3>مصطلحات العلاج التدعيمي والطبي النفسي</h3>
+<table class="tbl"><thead><tr><th>المصطلح بالإنجليزي</th><th>المقابل العربي</th><th>الشرح</th></tr></thead><tbody>
+<tr class="tm"><td class="en">Supportive Therapy</td><td class="ar">العلاج التدعيمي</td><td class="ex">علاج نفسي سطحي يتعامل مع الجزء السليم في الشخصية ويدعمه، ويعتمد الإقناع والطمأنينة.</td></tr>
+<tr class="tm"><td class="en">Suggestion</td><td class="ar">الإيحاء</td><td class="ex">نصائح حذرة للسلوك الواعي أو رسائل لاشعورية تزيل الأعراض وتغرس الأمل الواقعي دون كشف الصراعات.</td></tr>
+<tr class="tm"><td class="en">Psychiatry</td><td class="ar">العلاج الطبي النفسي (الطب النفسي)</td><td class="ex">مسار يعتمد على التفاعل بين النفس والجسد، ويدمج الفسيولوجيا وعلم الأعصاب لعلاج الاضطرابات.</td></tr>
+<tr class="tm"><td class="en">ECT (Electroconvulsive Therapy)</td><td class="ar">العلاج بالصدمات الكهربائية</td><td class="ex">تمرير شحنات كهربائية لإحداث تشنجات تغيّر كيمياء المخ وتؤثر على الدماغ البيني والغدة النخامية.</td></tr>
+<tr class="tm"><td class="en">Placebo</td><td class="ar">الدواء الوهمي</td><td class="ex">دواء بلا مواد فعلية يُصنع من النشا والسكر والألوان، ويُستخدم لإيهام المريض أنه يُعالج فيستجيب.</td></tr>
+<tr class="tm"><td class="en">Antidepressants</td><td class="ar">مضادات الاكتئاب</td><td class="ex">أدوية تنظم الانفعال والمزاج وتصحح التغييرات الشاذة في الاكتئاب، ومنها ثلاثية الحلقات ومثبطات الأوكسيداز.</td></tr>
+<tr class="tm"><td class="en">MAO Inhibitors</td><td class="ar">مثبطات الإنزيم المؤكسد للأمينات الأحادية</td><td class="ex">مجموعة مضادات اكتئاب تزيد الأمينات الحيوية فيقل الاكتئاب، ومن أمثلتها Nardil وParnate.</td></tr>
+<tr class="tm"><td class="en">Tricyclics</td><td class="ar">مضادات الاكتئاب ثلاثية الحلقات</td><td class="ex">تقفل آلية إعادة أخذ الناقلات العصبية فتؤخر إزالة الأمينات الأحادية، ومن أمثلتها Tofranil وAventyl.</td></tr>
+<tr class="tm"><td class="en">Tranquilizers</td><td class="ar">المهدئات</td><td class="ex">أدوية مضادة للقلق تُحدث أثراً مهدئاً لا مثبطاً، وتُستخدم في القلق الخفيف والاضطرابات الانفعالية.</td></tr>
+<tr class="tm"><td class="en">Stimulants</td><td class="ar">المنبهات</td><td class="ex">تنبه الجهاز العصبي المركزي وتزيد الطاقة الجسمية والعقلية، والإفراط فيها قد يسبب إدماناً.</td></tr>
+<tr class="tm"><td class="en">Hypnotics</td><td class="ar">المنومات</td><td class="ex">أدوية تُعطى قبل النوم للمساعدة على الهدوء في الأرق واضطراب النوم والهياج.</td></tr>
+<tr class="tm"><td class="en">Hallucinogens</td><td class="ar">عقاقير الهلوسة</td><td class="ex">تنقل الشخص إلى عوالم حسية غريبة وتثير المكبوتات، وقد تؤدي إلى ذهان مستديم، مثل LSD والميسكالين.</td></tr>
+<tr class="tm"><td class="en">Antabuse (Disulfiram)</td><td class="ar">مضاد الإدمان الكحولي</td><td class="ex">عقار يسبب أعراضاً مزعجة عند تناول الكحول، فيُستخدم لعلاج الإدمان الكحولي.</td></tr>
+<tr class="tm"><td class="en">Reassurance</td><td class="ar">التطمين</td><td class="ex">أسلوب تدعيمي يخفض القلق ويغرس الأمل الواقعي دون كشف الصراعات اللاشعورية.</td></tr>
+<tr class="tm"><td class="en">Setting Limits</td><td class="ar">وضع الحدود</td><td class="ex">منع صريح للسلوكيات المدمرة كالعنف والتحرش، لضمان أمن العلاقة العلاجية وتشكيل سلوك المريض.</td></tr>
+<tr class="tm"><td class="en">Electroconvulsive Therapy (ECT)</td><td class="ar">العلاج بالصدمات الكهربائية</td><td class="ex">تمرير شحنات كهربائية لإحداث تشنجات تغيّر كيمياء المخ، ويُستخدم في الاكتئاب الذهاني والفصام الحاد.</td></tr>
+<tr class="tm"><td class="en">MAOI</td><td class="ar">مثبطات الإنزيم المؤكسد للأمينات الأحادية</td><td class="ex">مجموعة مضادات اكتئاب تزيد الأمينات الحيوية فيقل الاكتئاب، ومن أمثلتها Nardil وParnate.</td></tr>
+<tr class="tm"><td class="en">Tricyclic Antidepressants</td><td class="ar">مضادات الاكتئاب ثلاثية الحلقات</td><td class="ex">تعمل على قفل آلية إعادة أخذ الناقلات العصبية فيؤخر إزالة الأمينات الأحادية، مثل توفرانيل وأفنتيل.</td></tr>
+<tr class="tm"><td class="en">Sedatives</td><td class="ar">المهدئات</td><td class="ex">مضادات القلق: تُحدث أثرًا مهدئًا لا مثبطًا، فتؤدي لاسترخاء عضلي وهدوء نفسي حركي، وفي الجرعات الكبيرة تعمل كمنومات.</td></tr>
+</tbody></table></div>
+<div class="tempty" id="tempty" style="display:none">مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</div>
+  </section>
   <section class="tab" id="s-a">
 <p class="small">الشرح والصوت والخرايط شغالين من غير نت بعد أول فتح. وتحت كل محاضرة شرحين مكتوبين: <strong>شرح الكتاب</strong> (شرح مطوّل للموضوع) و<strong>شرح الملخص</strong> (النقاط المكثفة للحفظ).</p>
 
     <div class="offpanel">
       <button class="dlbtn" id="dl-audio">نزّل الصوت كله عشان يشتغل من غير نت</button>
-      <div class="st" id="dl-status">الصفحة والشرح والـPDFs والخرايط بتتحفظ لوحدها أول ما تفتح، والصوت بيتحفظ أول ما تشغّله. الزرار ده بيحمّل الـ١٣ محاضرة مرة واحدة.</div>
+      <div class="st" id="dl-status">الصفحة والشرح والمصطلحات والـPDFs والخرايط بتتحفظ لوحدها أول ما تفتح، والصوت بيتحفظ أول ما تشغّله. الزرار ده بيحمّل الـ١٣ محاضرة مرة واحدة.</div>
     </div>
     <div class="pdfrow">
       <a class="pdfbtn" href="pdf/shrah.pdf" download="شرح العلاج النفسي.pdf">PDF الشرح (٤٣ صفحة)</a>
@@ -843,6 +1013,45 @@ render();
     hint.innerHTML = 'عشان يبقى زي التطبيق: من قائمة المتصفح اختار <strong>«إضافة إلى الشاشة الرئيسية»</strong>.';
     btn.parentNode.appendChild(hint);
   }
+})();
+</script>
+
+<script>
+(function(){
+  var q = document.getElementById('tsearch');
+  if (!q) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#s-t .tm'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('#s-t .tgroup'));
+  var count = document.getElementById('tcount');
+  var empty = document.getElementById('tempty');
+  function norm(s){
+    return (s||'').toLowerCase()
+      .replace(/[\u064B-\u0652\u0670]/g,'')
+      .replace(/[\u0622\u0623\u0625]/g,'\u0627')
+      .replace(/\u0649/g,'\u064A')
+      .replace(/\u0629/g,'\u0647')
+      .replace(/[\u200e\u200f\u202a-\u202e]/g,'')
+      .replace(/\s+/g,' ').trim();
+  }
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  cards.forEach(function(c){ c.dataset.k = norm(c.textContent); });
+  function apply(){
+    var v = norm(q.value);
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = !v || c.dataset.k.indexOf(v) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    groups.forEach(function(g){
+      var any = Array.prototype.some.call(g.querySelectorAll('.tm'), function(c){ return c.style.display !== 'none'; });
+      g.style.display = any ? '' : 'none';
+    });
+    if (count) count.textContent = v ? (ar(shown) + ' من ' + ar(cards.length) + ' مصطلح') : (ar(cards.length) + ' مصطلح');
+    if (empty) empty.style.display = shown ? 'none' : '';
+  }
+  q.addEventListener('input', apply);
+  apply();
 })();
 </script>
 </body></html>
