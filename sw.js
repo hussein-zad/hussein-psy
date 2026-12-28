@@ -1,5 +1,5 @@
 /* العلاج النفسي — service worker */
-const V = 'v4';
+const V = 'v5';
 const CORE = 'psy-core-' + V;
 const AUDIO = 'psy-audio-v1';
 
