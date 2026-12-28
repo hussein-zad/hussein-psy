@@ -1,7 +1,36 @@
 /* العلاج النفسي — service worker */
-const V = 'v5';
+const V = 'v6';
 const CORE = 'psy-core-' + V;
 const AUDIO = 'psy-audio-v1';
+
+const AUDIO_FILES = [
+  './audio/01.mp3',
+  './audio/02.mp3',
+  './audio/03.mp3',
+  './audio/04.mp3',
+  './audio/05.mp3',
+  './audio/06.mp3',
+  './audio/07.mp3',
+  './audio/08.mp3',
+  './audio/09.mp3',
+  './audio/10.mp3',
+  './audio/11.mp3',
+  './audio/12.mp3',
+  './audio/13.mp3',
+  './audio/v2/l01.mp3',
+  './audio/v2/l02.mp3',
+  './audio/v2/l03.mp3',
+  './audio/v2/l04.mp3',
+  './audio/v2/l05.mp3',
+  './audio/v2/l06.mp3',
+  './audio/v2/l07.mp3',
+  './audio/v2/l08.mp3',
+  './audio/v2/l09.mp3',
+  './audio/v2/l10.mp3',
+  './audio/v2/l11.mp3',
+  './audio/v2/l12.mp3',
+  './audio/v2/l13.mp3'
+];
 
 const CORE_FILES = [
   './',
@@ -84,5 +113,27 @@ self.addEventListener('fetch', (e) => {
         return res;
       });
     })
+  );
+});
+
+/* الصوت كله محلي: بيتحمّل في الكاش في الخلفية بعد التثبيت، عشان يشتغل من غير نت */
+self.addEventListener('install', (e) => {
+  e.waitUntil(
+    caches.open(AUDIO).then((c) =>
+      c.keys().then((have) => {
+        const got = {};
+        have.forEach((r) => { got[new URL(r.url).pathname] = 1; });
+        const list = AUDIO_FILES.filter((u) => !got[new URL(u, self.registration.scope).pathname]);
+        let i = 0;
+        const next = () => {
+          if (i >= list.length) return Promise.resolve();
+          const u = list[i++];
+          return fetch(new Request(u, {cache: 'reload'}))
+            .then((r) => (r && r.ok ? c.put(u, r).catch(() => {}) : null))
+            .catch(() => {}).then(next);
+        };
+        return next();
+      })
+    )
   );
 });
