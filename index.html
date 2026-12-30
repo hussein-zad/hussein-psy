@@ -114,6 +114,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
   <button data-tab="t">المصطلحات</button>
   <button data-tab="a">الصوت والشرح</button>
   <button data-tab="m">الخرايط</button>
+  <button data-tab="p">الملفات</button>
   <button data-tab="i">عن التطبيق</button>
 </nav>
 <main>
@@ -270,11 +271,20 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
   <section class="tab" id="s-a">
 <p class="small">الشرح والصوت والخرايط شغالين من غير نت بعد أول فتح. وتحت كل محاضرة شرحين مكتوبين: <strong>شرح الكتاب</strong> (شرح مطوّل للموضوع) و<strong>شرح الملخص</strong> (النقاط المكثفة للحفظ).</p>
 
+<div class="au" style="border:2px solid var(--red)">
+<div class="t">نموذج الامتحان الشامل — مراجعة صوتية</div>
+<div class="d">٧٫٥ دقيقة · ٧ أجزاء · سكريبت بالعامية المصرية</div>
+<audio controls preload="none" src="audio/exam.mp3"></audio>
+<a class="pdfbtn" style="display:block;margin:10px 0 0" href="audio/exam.mp3" download="نموذج الامتحان الشامل - العلاج النفسي.mp3">نزّل الصوت على الموبايل</a>
+</div>
+
     <div class="offpanel">
       <button class="dlbtn" id="dl-audio">نزّل الصوت كله عشان يشتغل من غير نت</button>
-      <div class="st" id="dl-status">الصفحة والشرح والمصطلحات والـPDFs والخرايط بتتحفظ لوحدها أول ما تفتح، والصوت بيتحفظ أول ما تشغّله. الزرار ده بيحمّل الـ١٣ محاضرة مرة واحدة.</div>
+      <div class="st" id="dl-status">الصفحة والشرح والمصطلحات والـPDFs والخرايط بتتحفظ لوحدها أول ما تفتح، والصوت بيتحفظ أول ما تشغّله. الزرار ده بيحمّل الـ١٣ محاضرة + مراجعة الامتحان مرة واحدة.</div>
     </div>
     <div class="pdfrow">
+      <a class="pdfbtn" href="pdf/exam.pdf" download="نموذج امتحان شامل - العلاج النفسي.pdf">PDF نموذج الامتحان (١٠ صفحات)</a>
+      <a class="pdfbtn" href="pdf/terms-summary.pdf" download="مصطلحات العلاج النفسي - كما في الملخص.pdf">PDF المصطلحات كما في الملخص (٦ صفحات)</a>
       <a class="pdfbtn" href="pdf/shrah.pdf" download="شرح العلاج النفسي.pdf">PDF الشرح (٤٣ صفحة)</a>
       <a class="pdfbtn" href="pdf/questions.pdf" download="اسئلة العلاج النفسي.pdf">PDF الأسئلة (٤٠ صفحة)</a>
     </div>
@@ -947,6 +957,43 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
 </div>
 </div>
   </section>
+  <section class="tab" id="s-p">
+    <p class="small">كل ملفات PDF في مكان واحد. الزرار الكبير بيحمّلهم كلهم مرة واحدة، وكل ملف ليه زرار لوحده. الملفات بتشتغل من غير نت بعد أول فتح أو أول تحميل.</p>
+    <div class="offpanel">
+      <button class="dlbtn" id="dl-pdfs">تحميل الملفات PDF</button>
+      <div class="st" id="pdf-status">٦ ملفات PDF — ٣٫٤ ميجابايت. لو المتصفح سألك السماح بتنزيل أكتر من ملف، اضغط «سماح».</div>
+    </div>
+    <div class="au">
+      <div class="t">نموذج الامتحان الشامل — ١٠ صفحات</div>
+      <div class="d">٣٢ سؤالاً بإجاباتها · ١٠٠ درجة · ٣ ساعات · ٩١٦ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/exam.pdf" download="نموذج امتحان شامل - العلاج النفسي.pdf">تحميل PDF</a>
+    </div>
+    <div class="au">
+      <div class="t">المصطلحات كما في الملخص — ٦ صفحات</div>
+      <div class="d">٥٢ مصطلحاً بالترتيب زي الملخص · ٢٥٩ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/terms-summary.pdf" download="مصطلحات العلاج النفسي - كما في الملخص.pdf">تحميل PDF</a>
+    </div>
+    <div class="au">
+      <div class="t">شرح المادة كامل — ٤٣ صفحة</div>
+      <div class="d">شرح كل فصل بالتفصيل · ٧٣٧ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/shrah.pdf" download="شرح العلاج النفسي.pdf">تحميل PDF</a>
+    </div>
+    <div class="au">
+      <div class="t">الأسئلة المقالية — ٤٠ صفحة</div>
+      <div class="d">٢٠٠ سؤال بإجاباتهم · ٦١٥ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/questions.pdf" download="اسئلة العلاج النفسي.pdf">تحميل PDF</a>
+    </div>
+    <div class="au">
+      <div class="t">المصطلحات بالإنجليزية — ٧٦ مصطلحاً</div>
+      <div class="d">المصطلح بالإنجليزي والعربي وشرحه · ٢١٢ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/terms.pdf" download="مصطلحات العلاج النفسي بالإنجليزية.pdf">تحميل PDF</a>
+    </div>
+    <div class="au">
+      <div class="t">الخرايط الذهنية — ١٢ خريطة</div>
+      <div class="d">المادة كلها في خرايط · ٦٣٥ كيلوبايت</div>
+      <a class="pdfbtn" style="display:block" href="pdf/maps.pdf" download="خرايط العلاج النفسي.pdf">تحميل PDF</a>
+    </div>
+  </section>
   <section class="tab" id="s-i">
     <div class="about">
       <h2>عن التطبيق</h2>
@@ -985,6 +1032,7 @@ function render(){
 search.addEventListener('input',render);
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
+  try{b.scrollIntoView({inline:'center',block:'nearest'});}catch(e){}
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id==='s-'+b.dataset.tab));
   window.scrollTo({top:0});
   history.replaceState(null,'','#tab-'+b.dataset.tab);
@@ -1004,6 +1052,7 @@ render();
   if (!btn) return;
   var urls = [];
   for (var i = 1; i <= 13; i++) { urls.push('audio/v2/l' + (i < 10 ? '0' + i : i) + '.mp3'); }
+  urls.push('audio/exam.mp3');
 
   function say(t){ if (st) st.textContent = t; }
 
@@ -1017,12 +1066,12 @@ render();
   function refresh(){
     if (!('caches' in window)) { btn.style.display = 'none'; return; }
     cachedCount().then(function(n){
-      if (n === 13) {
+      if (n === urls.length) {
         btn.disabled = true;
         btn.textContent = 'الصوت كله متحفظ ✓ يشتغل من غير نت';
         say('تقدر تقفل النت وتشغّل أي محاضرة.');
       } else if (n > 0) {
-        btn.textContent = 'كمّل تنزيل الصوت (' + n + ' من ١٣ متحفظ)';
+        btn.textContent = 'كمّل تنزيل الصوت (' + n + ' من ' + urls.length + ' متحفظ)';
       }
     });
   }
@@ -1041,8 +1090,8 @@ render();
         }
         var u = urls[i++];
         c.match(u).then(function(hit){
-          if (hit) { say('متحفظ ' + i + ' من ١٣…'); return step(); }
-          say('بيتحمّل ' + i + ' من ١٣…');
+          if (hit) { say('متحفظ ' + i + ' من ' + urls.length + '…'); return step(); }
+          say('بيتحمّل ' + i + ' من ' + urls.length + '…');
           return c.add(new Request(u, {cache: 'reload'})).catch(function(){}).then(step);
         });
       }
@@ -1099,6 +1148,29 @@ render();
   }
   q.addEventListener('input', apply);
   apply();
+})();
+</script>
+
+<script>
+(function(){
+  var b=document.getElementById('dl-pdfs'); if(!b) return;
+  var st=document.getElementById('pdf-status');
+  function say(t){ if(st) st.textContent=t; }
+  b.onclick=function(){
+    var links=[].slice.call(document.querySelectorAll('#s-p a.pdfbtn'));
+    if(!links.length) return;
+    b.disabled=true; var i=0;
+    (function step(){
+      if(i>=links.length){ say('اتحمّلوا كلهم ✓ ('+links.length+' ملفات). لو مش لاقيهم، بص في مجلد التنزيلات.'); b.disabled=false; return; }
+      var a=links[i++];
+      var x=document.createElement('a');
+      x.href=a.getAttribute('href');
+      x.download=a.getAttribute('download')||'file.pdf';
+      document.body.appendChild(x); x.click(); x.remove();
+      say('بيحمّل '+i+' من '+links.length+'…');
+      setTimeout(step, 1200);
+    })();
+  };
 })();
 </script>
 </body></html>
