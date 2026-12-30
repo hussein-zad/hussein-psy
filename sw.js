@@ -1,5 +1,5 @@
 /* العلاج النفسي — service worker */
-const V = 'v6';
+const V = 'v7';
 const CORE = 'psy-core-' + V;
 const AUDIO = 'psy-audio-v1';
 
@@ -29,7 +29,8 @@ const AUDIO_FILES = [
   './audio/v2/l10.mp3',
   './audio/v2/l11.mp3',
   './audio/v2/l12.mp3',
-  './audio/v2/l13.mp3'
+  './audio/v2/l13.mp3',
+  './audio/exam.mp3'
 ];
 
 const CORE_FILES = [
@@ -40,6 +41,8 @@ const CORE_FILES = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
+  './pdf/exam.pdf',
+  './pdf/terms-summary.pdf',
   './pdf/shrah.pdf',
   './pdf/questions.pdf',
   './pdf/terms.pdf',
